@@ -1,0 +1,2 @@
+cd C:\Users\Anurag\eclipse-workspace\OpenCartV121
+mvn clean test

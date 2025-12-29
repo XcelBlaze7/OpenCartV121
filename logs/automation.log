@@ -1,0 +1,26 @@
+15:06:20.659 [main] INFO  testCases.TC001_AccountRegistrationTest - **** Chrome Driver Launched ****
+15:06:21.284 [main] INFO  testCases.TC001_AccountRegistrationTest - **** URL fetched from properties file ****
+15:06:21.348 [main] INFO  testCases.TC001_AccountRegistrationTest - **** Starting TC001_AccountRegistrationTest ****
+15:06:21.433 [main] INFO  testCases.TC001_AccountRegistrationTest - **** Clicked on My Account link ****
+15:06:21.754 [main] INFO  testCases.TC001_AccountRegistrationTest - **** Clicked on Register link ****
+15:06:21.754 [main] INFO  testCases.TC001_AccountRegistrationTest - **** Provoding customer details ****
+15:06:23.063 [main] INFO  testCases.TC001_AccountRegistrationTest - **** Validating expected message ****
+15:06:23.089 [main] INFO  testCases.TC001_AccountRegistrationTest - **** Execution of TC001 is Completed ****
+15:06:23.975 [main] INFO  testCases.TC002_LoginTest - **** Chrome Driver Launched ****
+15:06:24.642 [main] INFO  testCases.TC002_LoginTest - **** URL fetched from properties file ****
+15:06:24.689 [main] INFO  testCases.TC002_LoginTest - ****** Starting TC_002_LoginTest *****
+15:06:26.162 [main] INFO  testCases.TC002_LoginTest - Login successful - My Account page displayed.
+15:06:26.162 [main] INFO  testCases.TC002_LoginTest - ****** Finished TC_002_LoginTest *****
+15:07:29.047 [main] INFO  testCases.TC001_AccountRegistrationTest - **** Chrome Driver Launched ****
+15:07:29.624 [main] INFO  testCases.TC001_AccountRegistrationTest - **** URL fetched from properties file ****
+15:07:29.689 [main] INFO  testCases.TC001_AccountRegistrationTest - **** Starting TC001_AccountRegistrationTest ****
+15:07:29.783 [main] INFO  testCases.TC001_AccountRegistrationTest - **** Clicked on My Account link ****
+15:07:30.107 [main] INFO  testCases.TC001_AccountRegistrationTest - **** Clicked on Register link ****
+15:07:30.110 [main] INFO  testCases.TC001_AccountRegistrationTest - **** Provoding customer details ****
+15:07:30.786 [main] INFO  testCases.TC001_AccountRegistrationTest - **** Validating expected message ****
+15:07:31.490 [main] INFO  testCases.TC001_AccountRegistrationTest - **** Execution of TC001 is Completed ****
+15:07:32.347 [main] INFO  testCases.TC002_LoginTest - **** Chrome Driver Launched ****
+15:07:32.977 [main] INFO  testCases.TC002_LoginTest - **** URL fetched from properties file ****
+15:07:33.023 [main] INFO  testCases.TC002_LoginTest - ****** Starting TC_002_LoginTest *****
+15:07:34.201 [main] INFO  testCases.TC002_LoginTest - Login successful - My Account page displayed.
+15:07:34.201 [main] INFO  testCases.TC002_LoginTest - ****** Finished TC_002_LoginTest *****
